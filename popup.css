@@ -1,0 +1,112 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f6f8fb;
+  color: #102a43;
+}
+
+.panel {
+  padding: 14px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.field {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #c6d2df;
+  border-radius: 8px;
+  background: #fff;
+  padding: 8px;
+  font-size: 13px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.field.small {
+  margin-bottom: 12px;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  background: #0b63d1;
+  color: #fff;
+  font-weight: 700;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.progress {
+  margin-top: 12px;
+  background: #fff;
+  border: 1px solid #d8e1eb;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.status-line {
+  font-size: 12px;
+}
+
+.meter-wrap {
+  margin-top: 8px;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #e3ebf4;
+  overflow: hidden;
+}
+
+.meter {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #0b63d1, #2aa876);
+  transition: width 0.2s ease;
+}
+
+.stats {
+  margin: 8px 0 0;
+  padding-left: 16px;
+  font-size: 12px;
+}
+
+.stats li {
+  margin: 3px 0;
+}
+
+.hint {
+  margin: 8px 0 0;
+  font-size: 11px;
+  color: #4b5f75;
+}

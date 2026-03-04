@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Epstein Downloader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="panel">
+    <h1>Epstein Downloader</h1>
+
+    <label class="field">
+      <span>Search term</span>
+      <input id="searchTerm" type="text" placeholder="trump" autocomplete="off" />
+    </label>
+
+    <div class="row">
+      <label class="field small">
+        <span>Max pages</span>
+        <input id="maxPages" type="number" min="1" max="5000" value="2000" />
+      </label>
+
+      <label class="field small">
+        <span>Delay (ms)</span>
+        <input id="downloadDelayMs" type="number" min="0" max="2000" value="25" />
+      </label>
+    </div>
+
+    <button id="startButton" type="button">Scrape & Download</button>
+
+    <section class="progress">
+      <div class="status-line">
+        <strong>Status:</strong>
+        <span id="statusText">Ready.</span>
+      </div>
+
+      <div class="meter-wrap">
+        <div class="meter" id="meter"></div>
+      </div>
+
+      <ul class="stats">
+        <li>Pages: <span id="pagesStat">0 / 0</span></li>
+        <li>Raw hits: <span id="rawHitsStat">0</span></li>
+        <li>Unique files: <span id="filesFoundStat">0</span></li>
+        <li>Downloaded: <span id="downloadedStat">0</span></li>
+        <li>Failed: <span id="failedStat">0</span></li>
+      </ul>
+
+      <p class="hint">Downloads go to <code>isodate-searchterm/</code>.</p>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
